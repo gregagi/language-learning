@@ -42,6 +42,13 @@ DEFAULT_DECKS = {
         {"csv": "nouns.csv", "deck": "Spanish Nouns"},
         {"csv": "useful_phrases.csv", "deck": "Spanish Phrases"},
         {"csv": "verbs.csv", "deck": "Spanish Verbs"},
+    ],
+    "portuguese": [
+        {"csv": "adjectives.csv", "deck": "Portuguese Adjectives"},
+        {"csv": "nouns_images.csv", "deck": "Portuguese Image Nouns"},
+        {"csv": "nouns.csv", "deck": "Portuguese Nouns"},
+        {"csv": "useful_phrases.csv", "deck": "Portuguese Phrases"},
+        {"csv": "verbs.csv", "deck": "Portuguese Verbs"},
     ]
 }
 

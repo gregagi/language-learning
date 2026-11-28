@@ -127,3 +127,13 @@ The script writes:
 - an editable prompt manifest in the image directory, such as `spanish/images/nouns_image_prompts.csv`
 
 Use the prompt manifest as a starting point, then review and tighten prompts for ambiguous concepts before generating images at scale. Prompt manifests live next to images because they are generation metadata, not import decks.
+
+## Brazilian Portuguese
+
+Edit the five CSVs in `portuguese/`. They use the Spanish deck categories but
+sync to separate Portuguese decks. Verb forms are in this order: eu,
+você/ele/ela, nós, vocês/eles/elas. Audio filenames start with `pt-br-` to
+keep them distinct in Anki's shared media collection.
+
+Preview with `python3 scripts/sync_to_anki.py --language portuguese --dry-run`.
+With Anki Desktop and AnkiConnect running, omit `--dry-run` to import and sync.
