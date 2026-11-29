@@ -130,7 +130,7 @@ Use the prompt manifest as a starting point, then review and tighten prompts for
 
 ## Brazilian Portuguese
 
-Edit the five CSVs in `portuguese/`. They use the Spanish deck categories but
+Edit the CSVs in `portuguese/`. They include a separate colors deck and
 sync to separate Portuguese decks. Verb forms are in this order: eu,
 você/ele/ela, nós, vocês/eles/elas. Audio filenames start with `pt-br-` to
 keep them distinct in Anki's shared media collection.
