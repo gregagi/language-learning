@@ -340,7 +340,12 @@ def sync_deck(
                         "modelName": model_name,
                         "fields": desired_fields,
                         "tags": ["language-learning", language_dir.name],
-                        "options": {"allowDuplicate": False, "duplicateScope": "deck"},
+                        # Anki's duplicate check strips markup. Distinct illustrated
+                        # prompts can compare equal; exact fronts are matched above.
+                        "options": {
+                            "allowDuplicate": spec.csv_path.name == "frequency_images.csv",
+                            "duplicateScope": "deck",
+                        },
                     }
                 },
             )
