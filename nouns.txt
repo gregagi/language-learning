@@ -77,3 +77,13 @@ nephew
 niece
 boyfriend
 girlfriend
+monday
+tuesday
+wednesday
+thursday
+friday
+saturday
+sunday
+car
+number
+cell phone
