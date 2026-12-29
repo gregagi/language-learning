@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added 50 Brazilian Portuguese cards with audio: weekdays, family and everyday picture cues (Twemoji by Twitter and contributors, CC BY 4.0), verbs, here, and counting.
 - Added basic Spanish family-member nouns with pronunciation audio.
 - Removed the standalone Spanish image colors deck; color cards remain covered by adjectives, with blue/yellow still in the mixed image noun deck.
 - Added 30 Spanish body-part nouns to the translation noun deck and image noun deck, including pronunciation audio and simple no-text image cards.
